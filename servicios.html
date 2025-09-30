@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechNova | Servicios</title>
+  <meta name="description" content="Servicios de armado, mantenimiento y actualización de PCs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-theme="dark">
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="TechNova Inicio">
+        <img class="logo-img" src="assets/img/escudo-bsc.png" alt="Barcelona SC" onerror="this.style.display='none'">
+        TechNova
+      </a>
+      <nav class="nav-links" data-nav-links>
+        <a href="index.html">Inicio</a>
+        <a href="quienes-somos.html">Máquinas</a>
+        <a class="active" href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn" data-theme-toggle aria-label="Cambiar tema">Tema</button>
+        <button class="btn" data-menu-toggle aria-label="Abrir menú">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Nuestros servicios</h1>
+      <p class="muted">Soluciones integrales para que saques el máximo rendimiento a tu equipo.</p>
+      <div class="grid grid-3">
+        <article class="card fade-up">
+          <img src="assets/img/gamer-pc.jpg" alt="PC Gamer" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>Armado a medida</h3>
+            <p class="muted">Seleccionamos componentes y ensamblamos según tus necesidades.</p>
+          </div>
+        </article>
+        <article class="card fade-up delay-2">
+          <img src="assets/img/gamer-teclado.jpg" alt="Teclado mecánico RGB" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>Mantenimiento</h3>
+            <p class="muted">Limpieza profunda, cambio de pasta térmica y optimización.</p>
+          </div>
+        </article>
+        <article class="card fade-up delay-3">
+          <img src="assets/img/gamer-setup.jpg" alt="Setup gamer" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>Actualizaciones</h3>
+            <p class="muted">Mejoramos RAM, GPU, almacenamiento y sistema.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Cómo trabajamos</h2>
+      <div class="grid grid-2">
+        <div class="card content">
+          <h3>1. Diagnóstico</h3>
+          <p class="muted">Relevamos objetivos y presupuesto para ofrecerte la mejor propuesta.</p>
+        </div>
+        <div class="card content">
+          <h3>2. Propuesta</h3>
+          <p class="muted">Te enviamos opciones con tiempos y costos claros.</p>
+        </div>
+        <div class="card content">
+          <h3>3. Implementación</h3>
+          <p class="muted">Armado, configuración y pruebas de rendimiento.</p>
+        </div>
+        <div class="card content">
+          <h3>4. Entrega</h3>
+          <p class="muted">Envío seguro y soporte posventa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Galería gamer</h2>
+      <p class="muted">Teclados, monitores, sillas, mouse y setups que inspiran.</p>
+      <div class="gallery">
+        <img src="assets/img/gallery-teclado.jpg" alt="Teclado gamer RGB" onerror="this.style.display='none'">
+        <img src="assets/img/gallery-mouse.jpg" alt="Mouse gamer" onerror="this.style.display='none'">
+        <img src="assets/img/gallery-monitor.jpg" alt="Monitor 240Hz" onerror="this.style.display='none'">
+        <img src="assets/img/gallery-silla.jpg" alt="Silla gamer" onerror="this.style.display='none'">
+        <img src="assets/img/gallery-headset.jpg" alt="Audífonos gamer" onerror="this.style.display='none'">
+        <img src="assets/img/gallery-setup2.jpg" alt="Setup RGB" onerror="this.style.display='none'">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> TechNova. Todos los derechos reservados.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+

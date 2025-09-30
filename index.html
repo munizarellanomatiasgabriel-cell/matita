@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechNova | Inicio</title>
+  <meta name="description" content="Venta de computadoras, laptops y accesorios de alto rendimiento.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-theme="dark">
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="TechNova Inicio">
+        <img class="logo-img" src="assets/img/escudo-bsc.png" alt="Barcelona SC" onerror="this.style.display='none'">
+        TechNova
+      </a>
+      <nav class="nav-links" data-nav-links>
+        <a class="active" href="index.html">Inicio</a>
+        <a href="quienes-somos.html">Máquinas</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn" data-theme-toggle aria-label="Cambiar tema">Tema</button>
+        <button class="btn" data-menu-toggle aria-label="Abrir menú">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <span class="chip">NUEVO</span>
+        <h1>Computadoras potentes para tus metas más grandes</h1>
+        <p class="muted">Armamos PCs y laptops con componentes de última generación. Soporte experto, garantía y envíos a todo el país.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="#destacados">Ver destacados</a>
+          <a class="btn" href="servicios.html">Servicios</a>
+          <button class="btn" id="btn-bienvenida" type="button">Bienvenida</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="card-stack">
+          <div class="hero-badge" style="gap:10px;text-align:center;">
+            <img src="https://yt3.googleusercontent.com/47oY7gnOsQlVqvEHO9LtJeraJHQ-FzImzSaME1SH3VfSBpr7pQIJYF2HEDdsewec354A8iWRPQ=s900-c-k-c0x00ffffff-no-rj" alt="Barcelona SC" class="hero-escudo-xl glow-gold blend-screen"
+                 referrerpolicy="no-referrer"
+                 onerror="this.onerror=null; this.src='assets/img/escudo-bsc-gold.png'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destacados" class="section container">
+      <h2>Productos destacados</h2>
+      <p class="muted">Selección curada para gaming, diseño y oficina.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="assets/img/pc1.png" alt="PC Gamer" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>PC Gamer Élite</h3>
+            <p class="muted">RTX 4070 • Ryzen 7 • 32GB DDR5 • 1TB NVMe</p>
+            <div class="row">
+              <span class="price">$1,799</span>
+              <span class="old-price">$1,999</span>
+            </div>
+            <div class="spacer"></div>
+            <a class="btn btn-primary" href="contacto.html">Cotizar</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/laptop1.png" alt="Laptop Creativa" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>Laptop Creativa</h3>
+            <p class="muted">RTX 4060 • i7 13ª • 16GB • 1TB NVMe</p>
+            <div class="row">
+              <span class="price">$1,599</span>
+              <span class="old-price">$1,699</span>
+            </div>
+            <div class="spacer"></div>
+            <a class="btn btn-primary" href="contacto.html">Cotizar</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/img/office1.png" alt="PC Oficina" onerror="this.style.display='none'">
+          <div class="content">
+            <h3>PC Oficina Pro</h3>
+            <p class="muted">i5 12ª • 16GB • 512GB SSD • Wi‑Fi 6</p>
+            <div class="row">
+              <span class="price">$749</span>
+              <span class="old-price">$829</span>
+            </div>
+            <div class="spacer"></div>
+            <a class="btn btn-primary" href="contacto.html">Cotizar</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Por qué elegirnos</h2>
+      <div class="grid grid-3">
+        <div class="card content">
+          <h3>Asesoría experta</h3>
+          <p class="muted">Te guiamos según tu presupuesto y objetivos.</p>
+        </div>
+        <div class="card content">
+          <h3>Garantía total</h3>
+          <p class="muted">Componentes originales con garantía oficial.</p>
+        </div>
+        <div class="card content">
+          <h3>Envío seguro</h3>
+          <p class="muted">Empaque profesional y seguimiento en línea.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> TechNova. Todos los derechos reservados.</p>
+      <div class="social">
+        <img class="logo-img" src="assets/img/escudo-bsc.png" alt="Barcelona SC" onerror="this.style.display='none'">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

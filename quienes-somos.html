@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechNova | Quiénes Somos</title>
+  <meta name="description" content="Conoce nuestra misión, visión y equipo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-theme="dark">
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="TechNova Inicio">
+        <img class="logo-img" src="assets/img/escudo-bsc.png" alt="Barcelona SC" onerror="this.style.display='none'">
+        TechNova
+      </a>
+      <nav class="nav-links" data-nav-links>
+        <a href="index.html">Inicio</a>
+        <a class="active" href="quienes-somos.html">Máquinas</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn" data-theme-toggle aria-label="Cambiar tema">Tema</button>
+        <button class="btn" data-menu-toggle aria-label="Abrir menú">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Máquinas potentes a tu medida</h1>
+      <p class="muted">Desde 2015 ayudamos a estudiantes, gamers y profesionales a elegir la computadora ideal. Nos apasiona la tecnología y el servicio.</p>
+      <div class="divider"></div>
+      <div class="grid grid-2">
+        <div class="card content">
+          <h3>Misión</h3>
+          <p class="muted">Acercar tecnología de alto rendimiento con asesoría transparente y honesta.</p>
+        </div>
+        <div class="card content">
+          <h3>Visión</h3>
+          <p class="muted">Ser la tienda de referencia en computación personalizada en LATAM.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Equipo</h2>
+      <div class="grid grid-3">
+        <div class="card content">
+          <h3>Ana Torres</h3>
+          <p class="muted">Especialista en armado y compatibilidad de componentes.</p>
+        </div>
+        <div class="card content">
+          <h3>Carlos Vega</h3>
+          <p class="muted">Consultor en gaming y optimización de rendimiento.</p>
+        </div>
+        <div class="card content">
+          <h3>María López</h3>
+          <p class="muted">Atención al cliente y posventa.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> TechNova. Todos los derechos reservados.</p>
+      <div class="social">
+        <img class="logo-img" src="assets/img/escudo-bsc.png" alt="Barcelona SC" onerror="this.style.display='none'">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+
